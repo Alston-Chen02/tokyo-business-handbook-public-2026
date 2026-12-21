@@ -2,7 +2,7 @@
   "currency": "JPY",
   "kind": "spotSell",
   "rate": 0.207,
-  "quotedAt": "2026-12-21T21:24:00+08:00",
-  "fetchedAt": "2026-12-21T13:29:49.462345+00:00",
+  "quotedAt": "2026-12-22T05:31:00+08:00",
+  "fetchedAt": "2026-12-21T21:49:58.356693+00:00",
   "source": "https://rate.bot.com.tw/xrt?Lang=zh-TW"
 }
